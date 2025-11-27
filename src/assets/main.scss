@@ -1,0 +1,22 @@
+@import './base.scss';
+
+#app {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: var(--spacing-md);
+}
+
+@media (min-width: 768px) {
+  #app {
+    padding: var(--spacing-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  #app {
+    align-items: center;
+    padding: var(--spacing-2xl);
+  }
+}
